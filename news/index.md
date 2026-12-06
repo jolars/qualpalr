@@ -2,6 +2,8 @@
 
 ## qualpalr 2.1.0
 
+CRAN release: 2026-10-12
+
 ### New Features
 
 - [`qualpal()`](https://jolars.github.io/qualpalr/reference/qualpal.md)
